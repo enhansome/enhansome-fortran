@@ -78,11 +78,11 @@
             "id": 1286805,
             "language": "C",
             "license": "BSD-3-Clause",
-            "last_commit": "2026-11-27T14:00:08Z",
-            "open_issues": 136,
+            "last_commit": "2026-11-27T22:49:54Z",
+            "open_issues": 135,
             "owner": "OpenMathLib",
             "repo": "OpenBLAS",
-            "stars": 7701,
+            "stars": 7702,
             "topics": [
               "blas",
               "lapack",
@@ -437,7 +437,7 @@
             "language": "Rust",
             "license": "MIT",
             "last_commit": "2026-11-14T04:13:20Z",
-            "open_issues": 0,
+            "open_issues": 1,
             "owner": "sbryngelson",
             "repo": "ffmt",
             "stars": 8,
@@ -499,11 +499,11 @@
             "id": 198475661,
             "language": "Fortran",
             "license": "MIT",
-            "last_commit": "2026-11-27T19:07:12Z",
-            "open_issues": 160,
+            "last_commit": "2026-11-28T21:24:43Z",
+            "open_issues": 158,
             "owner": "MFlowCode",
             "repo": "MFC",
-            "stars": 445,
+            "stars": 446,
             "topics": [
               "amd-gpu",
               "cfd",
@@ -565,7 +565,7 @@
     }
   ],
   "metadata": {
-    "last_updated": "2026-11-27T22:24:40.020Z",
+    "last_updated": "2026-11-28T21:26:57.706Z",
     "original_repository_info": {
       "archived": false,
       "description": "Awesome list of Fortran libs",
