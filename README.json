@@ -82,7 +82,7 @@
             "open_issues": 135,
             "owner": "OpenMathLib",
             "repo": "OpenBLAS",
-            "stars": 7702,
+            "stars": 7703,
             "topics": [
               "blas",
               "lapack",
@@ -499,8 +499,8 @@
             "id": 198475661,
             "language": "Fortran",
             "license": "MIT",
-            "last_commit": "2026-11-28T21:24:43Z",
-            "open_issues": 158,
+            "last_commit": "2026-11-29T20:41:26Z",
+            "open_issues": 159,
             "owner": "MFlowCode",
             "repo": "MFC",
             "stars": 446,
@@ -565,7 +565,7 @@
     }
   ],
   "metadata": {
-    "last_updated": "2026-11-28T21:26:57.706Z",
+    "last_updated": "2026-11-29T21:29:41.259Z",
     "original_repository_info": {
       "archived": false,
       "description": "Awesome list of Fortran libs",
